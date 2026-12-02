@@ -429,5 +429,6 @@ with six Euler steps. See DEPENDENCIES.md for dependencies and verification.
 ## Juggernaut Moss Turbo
 
 `juggernaut-moss-turbo` uses the INT8 Juggernaut Moss model, DMD2 LoRA,
-MOSS text encoder and small FLUX.2 VAE. It retains the supplied eight-step,
-CFG 2 settings. See DEPENDENCIES.md for dependencies and validation.
+MOSS text encoder and small FLUX.2 VAE. Steps and CFG are editable and default
+to the supplied eight steps and CFG 2. See DEPENDENCIES.md for dependencies and
+validation.

@@ -99,8 +99,8 @@
     "9": {
       "inputs": {
         "seed": 289045599275014,
-        "steps": 8,
-        "cfg": 2,
+        "steps": "API_STEPS",
+        "cfg": "API_CFG",
         "sampler_name": "euler_ancestral",
         "scheduler": "simple",
         "denoise": 1,
@@ -166,7 +166,9 @@
     "API_POSITIVE_PROMPT": "POSITIVE_PROMPT",
     "API_NEGATIVE_PROMPT": "",
     "API_WIDTH": 1152,
-    "API_HEIGHT": 896
+    "API_HEIGHT": 896,
+    "API_STEPS": 8,
+    "API_CFG": 2
   },
   "id": "cf4ceddae32a4a65bd18ed1b4ae47536"
 }
