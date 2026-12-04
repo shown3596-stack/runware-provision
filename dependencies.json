@@ -739,14 +739,13 @@
       "verified_date": "2026-11-22",
       "approx_gb": 14.23
     },
-    "models/loras/chatrlabs-omni-turbo-8step-fp32.safetensors": {
-      "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1/resolve/142de7a5af56387c5282a0e91532cafc726af7b8/chatrlabs-omni-turbo-8step-fp32.safetensors",
-      "source": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1/blob/142de7a5af56387c5282a0e91532cafc726af7b8/chatrlabs-omni-turbo-8step-fp32.safetensors",
-      "revision": "142de7a5af56387c5282a0e91532cafc726af7b8",
-      "sha256": "77e8863bed85e7baebd31e242810a708e11071674e42b7c21b0ff9c88cd94b43",
+    "models/loras/chatrlabs-omni-turbo-4step-fp32.safetensors": {
+      "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized/resolve/2e6944001a8a66da84ad8df7a14e5aaf6d2b7a8f/chatrlabs-omni-turbo-4step-fp32.safetensors",
+      "source": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized/blob/2e6944001a8a66da84ad8df7a14e5aaf6d2b7a8f/chatrlabs-omni-turbo-4step-fp32.safetensors",
+      "revision": "2e6944001a8a66da84ad8df7a14e5aaf6d2b7a8f",
+      "sha256": "9d46f2cfcf01d6980017b72e2ea11ab6ca937cd9495cb9185665e352fba543fc",
       "size_bytes": 671148320,
       "review": null,
-      "verified_date": "2026-11-22",
       "approx_gb": 0.671
     },
     "models/diffusion_models/MiniMax-H3-Image-Pruned-Q4_K_M.gguf": {

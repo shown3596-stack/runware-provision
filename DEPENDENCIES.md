@@ -815,18 +815,19 @@ The ComfyUI LoRA is pinned to `lvladikov/MOSS-SFT-Distill-4step-LoRA` revision `
 # Qwen Image 2.1 Uncensored Omni Turbo — 22 November 2026
 
 The supplied graph is preserved separately; the app and provisioning copies use the
-ChatR BF16 Omni transformer and Turbo LoRA at strength 1. For the publisher's
-8-step Turbo schedule, the saved sampler was replaced with Euler, a CFG-1 basic
-guider and resolution-shifted raw sigma points 1, 7/8, ..., 1/8, ending in 0.
+ChatR BF16 Omni transformer and the 4-step Turbo LoRA released on 30 November
+2026 at strength 1. The sampler uses Euler and a CFG-1 basic guider. The four
+raw sigma points are 1, 0.75, 0.5 and 0.25, with a terminal zero appended after
+the resolution-dependent shift.
 The pinned ViggleTurboSigmas node calculates the Qwen Diffusers exponential shift
 from latent dimensions with no terminal stretch. This is an independently sourced
 scheduler node implementing the publisher's described schedule, not a published
 ChatR workflow. The positive prompt and dimensions are editable; the negative
 conditioning is unused at CFG 1. The submitted 1728-square default is retained.
-The model and LoRA are pinned by full revision, size and SHA-256; encoder and VAE
-are shared with Qwen 2.1. The LoRA was downloaded and checksum-verified on the
-previously connected Pod. The adapted graph, scheduler node installation and GPU
-inference have not been tested live. Qwen Research license limits use to
+The model and LoRA are pinned by full revision, size and SHA-256. The 4-step
+LoRA pin uses the publisher's Git LFS pointer. Encoder and VAE are shared with
+Qwen 2.1. Live installation and GPU inference for this variant are unverified.
+Qwen Research license limits use to
 non-commercial research and evaluation unless separately licensed.
 
 # MiniMax H3 Image Q4 GGUF
