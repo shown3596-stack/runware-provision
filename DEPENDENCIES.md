@@ -843,6 +843,21 @@ files and VAE were checksum-verified on the earlier pod. The supplied ComfyUI
 graph completed there; the parameterised app snapshot and a fresh Pod
 installation have not been GPU-tested.
 
+# Ideogram 4.6 INT8
+
+The text-to-image graph uses the publisher's INT8 ConvRot transformer and BF16
+Magic Prompt LoRA. Both files are gated and pinned by revision, size and SHA-256
+from authenticated Hugging Face metadata. The existing shared Qwen3-VL 8B INT8
+encoder and FLUX.2 VAE match the publisher template's files by SHA-256.
+
+ComfyUI 0.48.0 registers `Ideogram4Scheduler`, `Ideogram46MagicPrompt` and the
+`ideogram4` CLIP type. The source selector's 1 MP portrait setting resolves to
+832 × 1248. Artflow's width and height feed the latent, scheduler and Magic
+Prompt branch together. The scheduler accepts lengths from 256 to 8192 on a
+16-pixel grid. The supplied 12-step Euler schedule, basic guider and disabled
+Magic Prompt setting are preserved. Live model installation and inference have
+not been tested.
+
 # Juggernaut Moss Turbo — 25 November 2026
 
 The supplied graph uses Juggernaut Moss V1 INT8, its DMD2 LoRA at strength 1,

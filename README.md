@@ -427,6 +427,13 @@ See DEPENDENCIES.md for sources, license and verification status.
 `minimax-h3-image-q4-gguf` uses the pruned Q4 image model and Q3 text encoder
 with six Euler steps. See DEPENDENCIES.md for dependencies and verification.
 
+## Ideogram 4.6 INT8
+
+`ideogram-4-6-int8` uses native ComfyUI 0.48.0 nodes, the INT8 ConvRot
+transformer, and the shared Qwen3-VL encoder and FLUX.2 VAE. It defaults to
+832 × 1248 and 12 Euler steps with Magic Prompt off. Provisioning requires a
+Hugging Face token with access to the gated Ideogram Comfy weights.
+
 ## Juggernaut Moss Turbo
 
 `juggernaut-moss-turbo` uses the INT8 Juggernaut Moss model, DMD2 LoRA,

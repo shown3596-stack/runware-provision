@@ -28,6 +28,24 @@
     "2026-11-25: Juggernaut Moss Turbo uses pinned creator INT8 model and DMD2 LoRA, Comfy-Org small VAE and shared INT8 MOSS encoder. All four payloads were downloaded and SHA-256 verified on the current Pod; GPU execution and fresh-Pod provisioning remain unverified."
   ],
   "models": {
+    "models/diffusion_models/ideogram_4.6_int8_convrot.safetensors": {
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/d93b2476272e07ca999f8931ed950b7d8691c2ac/diffusion_models/ideogram_4.6_int8_convrot.safetensors",
+      "source": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/blob/d93b2476272e07ca999f8931ed950b7d8691c2ac/diffusion_models/ideogram_4.6_int8_convrot.safetensors",
+      "revision": "d93b2476272e07ca999f8931ed950b7d8691c2ac",
+      "sha256": "065b12b2ccd96cf7a79a89d8bb8bd932e7fd756b24ed249c980d1a712042d5af",
+      "size_bytes": 9588217306,
+      "approx_gb": 9.588,
+      "review": null
+    },
+    "models/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors": {
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/d93b2476272e07ca999f8931ed950b7d8691c2ac/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+      "source": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/blob/d93b2476272e07ca999f8931ed950b7d8691c2ac/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+      "revision": "d93b2476272e07ca999f8931ed950b7d8691c2ac",
+      "sha256": "6619532aa6cd3ee869a5efeb7f808b35fbdf48c0e96e52bcba24fdcedf2670c0",
+      "size_bytes": 840052936,
+      "approx_gb": 0.840,
+      "review": null
+    },
     "models/diffusion_models/qwen_image_2512_fp8_e4m3fn.safetensors": {
       "url": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/ad4cf4a39bcbda5be137c74bcce84c42fcd2b11d/split_files/diffusion_models/qwen_image_2512_fp8_e4m3fn.safetensors",
       "source": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/ad4cf4a39bcbda5be137c74bcce84c42fcd2b11d/split_files/diffusion_models/qwen_image_2512_fp8_e4m3fn.safetensors",
@@ -903,6 +921,8 @@
     }
   },
   "core_nodes": {
+    "Ideogram4Scheduler": "https://github.com/Comfy-Org/ComfyUI/blob/96489a738aa2b10cf8505d63348543d5d9e0595a/comfy_extras/nodes_ideogram4.py",
+    "Ideogram46MagicPrompt": "https://github.com/Comfy-Org/ComfyUI/blob/96489a738aa2b10cf8505d63348543d5d9e0595a/comfy_extras/nodes_ideogram4.py",
     "CLIPLoader": "https://github.com/Comfy-Org/ComfyUI/blob/master/nodes.py",
     "CLIPTextEncode": "https://github.com/Comfy-Org/ComfyUI/blob/master/nodes.py",
     "ConditioningZeroOut": "https://github.com/Comfy-Org/ComfyUI/blob/master/nodes.py",
