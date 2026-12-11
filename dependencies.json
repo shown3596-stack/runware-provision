@@ -28,6 +28,15 @@
     "2026-11-25: Juggernaut Moss Turbo uses pinned creator INT8 model and DMD2 LoRA, Comfy-Org small VAE and shared INT8 MOSS encoder. All four payloads were downloaded and SHA-256 verified on the current Pod; GPU execution and fresh-Pod provisioning remain unverified."
   ],
   "models": {
+    "models/loras/Realism_Engine_Ideogram_4_6_V1.safetensors": {
+      "url": "https://huggingface.co/RazzzHF/Realism_Engine_Ideogram_4.6/resolve/470ac555b1da5d78f12fef2cd6661360f75a9f42/Realism_Engine_Ideogram_4_6_V1.safetensors",
+      "source": "https://huggingface.co/RazzzHF/Realism_Engine_Ideogram_4.6/blob/470ac555b1da5d78f12fef2cd6661360f75a9f42/Realism_Engine_Ideogram_4_6_V1.safetensors",
+      "revision": "470ac555b1da5d78f12fef2cd6661360f75a9f42",
+      "sha256": "47073fc566c27eb0863fc0efa1298f517e4fbbad78886de1d2495495c5685502",
+      "size_bytes": 1123105192,
+      "approx_gb": 1.123,
+      "review": null
+    },
     "models/diffusion_models/ideogram_4.6_int8_convrot.safetensors": {
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/d93b2476272e07ca999f8931ed950b7d8691c2ac/diffusion_models/ideogram_4.6_int8_convrot.safetensors",
       "source": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/blob/d93b2476272e07ca999f8931ed950b7d8691c2ac/diffusion_models/ideogram_4.6_int8_convrot.safetensors",

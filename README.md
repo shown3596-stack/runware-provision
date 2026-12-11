@@ -434,6 +434,13 @@ transformer, and the shared Qwen3-VL encoder and FLUX.2 VAE. It defaults to
 832 × 1248 and 12 Euler steps with Magic Prompt off. Provisioning requires a
 Hugging Face token with access to the gated Ideogram Comfy weights.
 
+## Realism Engine Ideogram 4.6 V1
+
+`realism-engine-ideogram-4-6-v1` uses the Ideogram 4.6 INT8 graph with
+the Realism Engine V1 LoRA at model strength 1.0. It exposes prompt and dimensions
+in Artflow and defaults to 832 × 1248, 12 Euler steps and Magic Prompt off.
+See DEPENDENCIES.md for the pinned LoRA and verification status.
+
 ## Juggernaut Moss Turbo
 
 `juggernaut-moss-turbo` uses the INT8 Juggernaut Moss model, DMD2 LoRA,

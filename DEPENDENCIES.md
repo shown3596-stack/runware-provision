@@ -858,6 +858,19 @@ Prompt branch together. The scheduler accepts lengths from 256 to 8192 on a
 Magic Prompt setting are preserved. Live model installation and inference have
 not been tested.
 
+# Realism Engine Ideogram 4.6 V1
+
+The separate workflow applies RazzzHF's Realism Engine V1 LoRA through the
+core `LoraLoaderModelOnly` node, with strength 1.0 feeding the basic guider.
+It shares the base Ideogram 4.6 INT8 dependencies and uses 12 Euler steps at
+832 × 1248 by default. Magic Prompt defaults to off. The prompt, width and
+height are editable in Artflow.
+
+The [publisher's LoRA](https://huggingface.co/RazzzHF/Realism_Engine_Ideogram_4.6/blob/470ac555b1da5d78f12fef2cd6661360f75a9f42/Realism_Engine_Ideogram_4_6_V1.safetensors)
+is 1,123,105,192 bytes. The pinned file metadata matches the SHA-256 verified
+when installing the LoRA on the current Pod. GPU execution of the combined
+INT8 and LoRA graph has not been verified.
+
 # Juggernaut Moss Turbo — 25 November 2026
 
 The supplied graph uses Juggernaut Moss V1 INT8, its DMD2 LoRA at strength 1,
