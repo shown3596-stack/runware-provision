@@ -1,3 +1,16 @@
+# Juggernaut MOSS Turbo V1 INT8 — 16 December 2026
+
+Added `juggernaut-moss-turbo-v1-int8.json` (ID `8da232c4581b4ea4a533353caf0d457a`).
+The supplied text-to-image graph uses seven Euler/simple steps, CFG 1, and
+the shared Flux 2 small VAE. Prompt fields and dimensions are editable, with
+a 704 × 704 default from the original square resolution selector.
+
+The manifest pins Kandoo’s INT8 ConvRot Turbo checkpoint and PotatoForge’s
+Qwen3.5 9B W4A8 text-only encoder to their Hugging Face revisions and SHA-256
+digests. The encoder requires ComfyUI with `asym_w4a8_int8` support. Its
+publisher tested it on ComfyUI 0.48.0. Both new model files were checksum
+verified on Pod `63.141.33.148:22001`. The workflow has been validated offline.
+
 # MOSS Image Base DMD 8 Step: editable steps — 7 November 2026
 
 The existing Base DMD workflow exposes `API_STEPS`, retaining its original default of 8. Its model, eight-step LoRA, sampler, conditioning and other defaults are unchanged. The app and provisioning snapshots are synchronized; alternate step counts have not been evaluated on a GPU. Rapid MOSS SFT 4 Step and MOSS Image SFT 4 Step already had editable steps; Rapid MOSS retains its adapter-enforced maximum of 4.

@@ -824,6 +824,26 @@
       "approx_gb": 0.25,
       "review": null,
       "verified_date": "2026-11-25"
+    },
+    "models/text_encoders/qwen3.5_9b_w4a8_gptq_textonly.safetensors": {
+      "url": "https://huggingface.co/PotatoForge/qwen3.5-9b-w4a8-textonly/resolve/656d0614f7abb313e66ba07e0aff73669998fe0f/qwen3.5_9b_w4a8_gptq_textonly.safetensors",
+      "source": "https://huggingface.co/PotatoForge/qwen3.5-9b-w4a8-textonly/blob/656d0614f7abb313e66ba07e0aff73669998fe0f/qwen3.5_9b_w4a8_gptq_textonly.safetensors",
+      "revision": "656d0614f7abb313e66ba07e0aff73669998fe0f",
+      "sha256": "bfd42d73586f52bdb4397e219d9b95441b1af84b3f9212c7286cdc509928d274",
+      "size_bytes": 4926837368,
+      "approx_gb": 4.927,
+      "review": null,
+      "verified_date": "2026-12-16"
+    },
+    "models/diffusion_models/juggernaut_moss_turbo_v1_int8_convrot.safetensors": {
+      "url": "https://huggingface.co/Kandoo/Juggernaut-Moss-Turbo-Beta/resolve/bc82aa92688fee30389fd5b0d29f9e20dcccd14d/juggernaut_moss_turbo_v1_int8_convrot.safetensors",
+      "source": "https://huggingface.co/Kandoo/Juggernaut-Moss-Turbo-Beta/blob/bc82aa92688fee30389fd5b0d29f9e20dcccd14d/juggernaut_moss_turbo_v1_int8_convrot.safetensors",
+      "revision": "bc82aa92688fee30389fd5b0d29f9e20dcccd14d",
+      "sha256": "7c9d18d9490777d785130e0a9d1c3f750f9f41c9032892b7d5739032577395bd",
+      "size_bytes": 5413698958,
+      "approx_gb": 5.414,
+      "review": null,
+      "verified_date": "2026-12-16"
     }
   },
   "custom_nodes": {
@@ -1000,7 +1020,8 @@
     "GetImageSize": "https://github.com/Comfy-Org/ComfyUI/blob/master/comfy_extras/nodes_images.py",
     "PreviewGaussianSplat": "https://github.com/Comfy-Org/ComfyUI/blob/master/comfy_extras/nodes_load_3d.py",
     "JsonExtractString": "https://github.com/Comfy-Org/ComfyUI/blob/a277b5bf213e8a44fa34817b7770b54f86ef4cea/comfy_extras/nodes_string.py",
-    "MiniMaxH3ImageConditioning": "https://github.com/Comfy-Org/ComfyUI/blob/a277b5bf213e8a44fa34817b7770b54f86ef4cea/comfy_extras/nodes_minimax_h3.py"
+    "MiniMaxH3ImageConditioning": "https://github.com/Comfy-Org/ComfyUI/blob/a277b5bf213e8a44fa34817b7770b54f86ef4cea/comfy_extras/nodes_minimax_h3.py",
+    "PreviewImage": "https://github.com/Comfy-Org/ComfyUI/blob/master/nodes.py"
   },
   "workflows": {
     "qwen-2512.json": {

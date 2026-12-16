@@ -1,0 +1,155 @@
+{
+  "name": "Juggernaut MOSS Turbo V1 INT8",
+  "workflow": {
+    "1": {
+      "inputs": {
+        "seed": 8846,
+        "steps": 7,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1,
+        "model": [
+          "13",
+          0
+        ],
+        "positive": [
+          "7",
+          0
+        ],
+        "negative": [
+          "10",
+          0
+        ],
+        "latent_image": [
+          "2",
+          0
+        ]
+      },
+      "class_type": "KSampler",
+      "_meta": {
+        "title": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.43.2"
+      }
+    },
+    "2": {
+      "inputs": {
+        "width": "API_WIDTH",
+        "height": "API_HEIGHT",
+        "batch_size": 1
+      },
+      "class_type": "EmptyLatentImage",
+      "_meta": {
+        "title": "Empty Latent Image",
+        "cnr_id": "comfy-core",
+        "ver": "0.43.2"
+      }
+    },
+    "4": {
+      "inputs": {
+        "samples": [
+          "1",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ]
+      },
+      "class_type": "VAEDecode",
+      "_meta": {
+        "title": "VAE Decode",
+        "cnr_id": "comfy-core",
+        "ver": "0.43.2"
+      }
+    },
+    "5": {
+      "inputs": {
+        "vae_name": "flux2-vae_small.safetensors"
+      },
+      "class_type": "VAELoader",
+      "_meta": {
+        "title": "Load VAE",
+        "cnr_id": "comfy-core",
+        "ver": "0.43.2"
+      }
+    },
+    "6": {
+      "inputs": {
+        "images": [
+          "4",
+          0
+        ]
+      },
+      "class_type": "PreviewImage",
+      "_meta": {
+        "title": "Preview Image",
+        "cnr_id": "comfy-core",
+        "ver": "0.43.2"
+      }
+    },
+    "7": {
+      "inputs": {
+        "text": "API_POSITIVE_PROMPT",
+        "clip": [
+          "11",
+          0
+        ]
+      },
+      "class_type": "CLIPTextEncode",
+      "_meta": {
+        "title": "CLIP Text Encode (Prompt)",
+        "cnr_id": "comfy-core",
+        "ver": "0.43.2"
+      }
+    },
+    "10": {
+      "inputs": {
+        "text": "API_NEGATIVE_PROMPT",
+        "clip": [
+          "11",
+          0
+        ]
+      },
+      "class_type": "CLIPTextEncode",
+      "_meta": {
+        "title": "CLIP Text Encode (Prompt)",
+        "cnr_id": "comfy-core",
+        "ver": "0.43.2"
+      }
+    },
+    "11": {
+      "inputs": {
+        "clip_name": "qwen3.5_9b_w4a8_gptq_textonly.safetensors",
+        "type": "moss_image",
+        "device": "default"
+      },
+      "class_type": "CLIPLoader",
+      "_meta": {
+        "title": "Load CLIP",
+        "cnr_id": "comfy-core",
+        "ver": "0.43.2"
+      }
+    },
+    "13": {
+      "inputs": {
+        "unet_name": "juggernaut_moss_turbo_v1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      },
+      "class_type": "UNETLoader",
+      "_meta": {
+        "title": "Load Diffusion Model",
+        "cnr_id": "comfy-core",
+        "ver": "0.43.2"
+      }
+    }
+  },
+  "parameter_defaults": {
+    "API_POSITIVE_PROMPT": "POSITIVE",
+    "API_NEGATIVE_PROMPT": "",
+    "API_WIDTH": 704,
+    "API_HEIGHT": 704
+  },
+  "id": "8da232c4581b4ea4a533353caf0d457a"
+}
