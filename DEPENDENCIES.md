@@ -1,3 +1,13 @@
+# MOSS depth conditioning — 21 December 2026
+
+All 14 MOSS image workflows and both dedicated OpenPose experiments include
+the pinned [depth LoRA](https://huggingface.co/thedeoxen/MOSS-Image-depth-control-lora)
+as an extra model (290,254,336 bytes shared). Its SHA-256 and size come
+from publisher LFS metadata. The helper selects one control adapter per
+request. Artflow supplies the reference image, so no depth estimator is
+required. The author uses Depth Anything V2. The editor's approximate
+body depth is experimental and needs a live quality comparison.
+
 # Optional MOSS OpenPose — 21 December 2026
 
 Selecting any of the 14 standard MOSS image workflows includes the pinned
