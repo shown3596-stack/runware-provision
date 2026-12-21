@@ -135,7 +135,7 @@
           0
         ],
         "vae": [
-          "5",
+          "13",
           0
         ]
       },
@@ -160,6 +160,32 @@
         "cnr_id": "comfy-core",
         "ver": "0.46.0"
       }
+    },
+    "12": {
+      "inputs": {
+        "vae_name": "mossfet_v2.safetensors"
+      },
+      "class_type": "MOSSFETVAELoader",
+      "_meta": {
+        "title": "Load MOSSFET VAE"
+      }
+    },
+    "13": {
+      "inputs": {
+        "switch": "API_VAE",
+        "on_false": [
+          "5",
+          0
+        ],
+        "on_true": [
+          "12",
+          0
+        ]
+      },
+      "class_type": "ComfySwitchNode",
+      "_meta": {
+        "title": "Select VAE"
+      }
     }
   },
   "parameter_defaults": {
@@ -168,7 +194,8 @@
     "API_WIDTH": 1152,
     "API_HEIGHT": 896,
     "API_STEPS": 8,
-    "API_CFG": 2
+    "API_CFG": 2,
+    "API_VAE": "Flux 2"
   },
   "id": "cf4ceddae32a4a65bd18ed1b4ae47536"
 }

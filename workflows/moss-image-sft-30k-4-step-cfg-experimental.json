@@ -83,7 +83,7 @@
           0
         ],
         "vae": [
-          "11",
+          "25",
           0
         ]
       },
@@ -279,6 +279,32 @@
       "_meta": {
         "title": "Select eight steps"
       }
+    },
+    "24": {
+      "inputs": {
+        "vae_name": "mossfet_v2.safetensors"
+      },
+      "class_type": "MOSSFETVAELoader",
+      "_meta": {
+        "title": "Load MOSSFET VAE"
+      }
+    },
+    "25": {
+      "inputs": {
+        "switch": "API_VAE",
+        "on_false": [
+          "11",
+          0
+        ],
+        "on_true": [
+          "24",
+          0
+        ]
+      },
+      "class_type": "ComfySwitchNode",
+      "_meta": {
+        "title": "Select VAE"
+      }
     }
   },
   "parameter_defaults": {
@@ -287,7 +313,8 @@
     "API_WIDTH": 1024,
     "API_HEIGHT": 1024,
     "API_STEPS": 4,
-    "API_CFG": 2
+    "API_CFG": 2,
+    "API_VAE": "Flux 2"
   },
   "id": "eb2ba603e339487b8b24832d422494b5"
 }

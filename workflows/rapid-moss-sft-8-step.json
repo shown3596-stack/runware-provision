@@ -92,7 +92,7 @@
           0
         ],
         "vae": [
-          "12",
+          "16",
           0
         ]
       },
@@ -182,6 +182,32 @@
       "_meta": {
         "title": "Zeroed negative conditioning"
       }
+    },
+    "15": {
+      "inputs": {
+        "vae_name": "mossfet_v2.safetensors"
+      },
+      "class_type": "MOSSFETVAELoader",
+      "_meta": {
+        "title": "Load MOSSFET VAE"
+      }
+    },
+    "16": {
+      "inputs": {
+        "switch": "API_VAE",
+        "on_false": [
+          "12",
+          0
+        ],
+        "on_true": [
+          "15",
+          0
+        ]
+      },
+      "class_type": "ComfySwitchNode",
+      "_meta": {
+        "title": "Select VAE"
+      }
     }
   },
   "parameter_defaults": {
@@ -189,7 +215,8 @@
     "API_WIDTH": 1328,
     "API_HEIGHT": 1024,
     "API_STEPS": 8,
-    "API_CFG": 1
+    "API_CFG": 1,
+    "API_VAE": "Flux 2"
   },
   "id": "940e3a43ccce43a98e634778a3af38e7"
 }

@@ -1,3 +1,13 @@
+# Selectable MOSS VAE — 21 December 2026
+
+All 13 MOSS text-to-image workflows now expose a VAE choice through
+`API_VAE` on a lazy `ComfySwitchNode`. Each graph provisions both its
+original Flux 2 VAE and the pinned full MOSSFET V2 VAE and custom loader.
+The MOSSFET comparison workflow retains MOSSFET as its default and offers
+the full Flux 2 VAE. All other defaults remain as originally saved.
+The helper converts the two allowed choices to a boolean switch, and
+the selected decoder is loaded during execution.
+
 # Kromoss V3 12K and MOSSFET V2 — 21 December 2026
 
 Added `kromoss-v3-bf16-12k-8-step-2026-12-21.json`
