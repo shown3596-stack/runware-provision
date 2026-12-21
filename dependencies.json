@@ -28,6 +28,42 @@
     "2026-11-25: Juggernaut Moss Turbo uses pinned creator INT8 model and DMD2 LoRA, Comfy-Org small VAE and shared INT8 MOSS encoder. All four payloads were downloaded and SHA-256 verified on the current Pod; GPU execution and fresh-Pod provisioning remain unverified."
   ],
   "models": {
+    "models/diffusion_models/kromoss_int8_convrot_OPD-priming.safetensors": {
+      "url": "https://huggingface.co/lodestones/Kromoss/resolve/6aa0ae3503a073dc1b23d506a188972cc3cb8972/diffusion_models/kromoss_int8_convrot_OPD-priming.safetensors",
+      "source": "https://huggingface.co/lodestones/Kromoss/blob/6aa0ae3503a073dc1b23d506a188972cc3cb8972/diffusion_models/kromoss_int8_convrot_OPD-priming.safetensors",
+      "revision": "6aa0ae3503a073dc1b23d506a188972cc3cb8972",
+      "sha256": "25adb080a562b0f47ed240ca3504c1c89512186d38dc43311e288b6ac0fd96dd",
+      "size_bytes": 5413698958,
+      "approx_gb": 5.414,
+      "review": null
+    },
+    "models/loras/opd-priming-8-steps-dmd-lora_cfg-static_46000.safetensors": {
+      "url": "https://huggingface.co/lodestones/Kromoss/resolve/6aa0ae3503a073dc1b23d506a188972cc3cb8972/experimental/opd-priming-8-steps-dmd-lora_cfg-static_46000.safetensors",
+      "source": "https://huggingface.co/lodestones/Kromoss/blob/6aa0ae3503a073dc1b23d506a188972cc3cb8972/experimental/opd-priming-8-steps-dmd-lora_cfg-static_46000.safetensors",
+      "revision": "6aa0ae3503a073dc1b23d506a188972cc3cb8972",
+      "sha256": "4f34b6b9d8e77facc53c005adc0cb116efff7b1f08a21d5d14fe26d8f8c74ba9",
+      "size_bytes": 1189176800,
+      "approx_gb": 1.189,
+      "review": null
+    },
+    "models/loras/moss_sft_2step_rank_64_lora_chk00021000_comfyui.safetensors": {
+      "url": "https://huggingface.co/lvladikov/MOSS-SFT-Distill-2step-LoRA/resolve/124caac0696d6fa5ef0ce648bb349ba2dbb8e6c8/moss_sft_2step_rank_64_lora_comfyui.safetensors",
+      "source": "https://huggingface.co/lvladikov/MOSS-SFT-Distill-2step-LoRA/blob/124caac0696d6fa5ef0ce648bb349ba2dbb8e6c8/moss_sft_2step_rank_64_lora_comfyui.safetensors",
+      "revision": "124caac0696d6fa5ef0ce648bb349ba2dbb8e6c8",
+      "sha256": "2773c509dcb906cbb58849efcce43806b5e746142298677503536586ff771664",
+      "size_bytes": 594633776,
+      "approx_gb": 0.595,
+      "review": null
+    },
+    "models/loras/moss_sft_4step_rank_64_lora_chk00060000_comfyui.safetensors": {
+      "url": "https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA/resolve/a4d7d0e0fdb301ff373ef5db0dc3a51294d6a18c/moss_sft_4step_rank_64_lora_comfyui.safetensors",
+      "source": "https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA/blob/a4d7d0e0fdb301ff373ef5db0dc3a51294d6a18c/moss_sft_4step_rank_64_lora_comfyui.safetensors",
+      "revision": "a4d7d0e0fdb301ff373ef5db0dc3a51294d6a18c",
+      "sha256": "173c30d319b18d7dfda78e53883a8953d747696a5ad17dae06d389891c0c5628",
+      "size_bytes": 594633680,
+      "approx_gb": 0.595,
+      "review": null
+    },
     "models/loras/Ideogram46_dev_DMD2_2steps_comfy.safetensors": {
       "url": "https://huggingface.co/siraxe/FUSION_ideogram_4.6/resolve/5d7278e833eb93a53bf3540aa25598399ad7cfa7/Ideogram46_dev_DMD2_2steps_comfy.safetensors",
       "source": "https://huggingface.co/siraxe/FUSION_ideogram_4.6/blob/5d7278e833eb93a53bf3540aa25598399ad7cfa7/Ideogram46_dev_DMD2_2steps_comfy.safetensors",

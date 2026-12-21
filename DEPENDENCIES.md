@@ -1,3 +1,26 @@
+# MOSS turbo workflows — 21 December 2026
+
+Added three dated text-to-image variants for comparison with the earlier
+Kromoss and SFT 30K entries:
+
+- `kromoss-v3-int8-46k-4-step-2026-12-21.json` (ID `8f87ef74f0264f3aa7eff34667427f31`):
+  Kromoss v3 OPD-priming INT8, matched 46K DMD LoRA at strength 1, four
+  Euler/simple steps, CFG 1 and native MOSS shift 5. Steps and CFG remain
+  editable. [Publisher](https://huggingface.co/lodestones/Kromoss).
+- `moss-image-sft-21k-2-step-2026-12-21.json` (ID `c65e20eeacd5440ebc576d35f77599cf`):
+  SFT BF16 with the 21K ComfyUI LoRA at strength 1 and fixed Euler sigmas
+  `1.0, 0.91, 0.0`, using BasicGuider.
+  [Publisher](https://huggingface.co/lvladikov/MOSS-SFT-Distill-2step-LoRA).
+- `moss-image-sft-60k-4-step-2026-12-21.json` (ID `6b9de506eeb34d06a5a37624a197625a`):
+  SFT BF16 with the 60K ComfyUI LoRA at strength 1 and fixed Euler sigmas
+  `1.0, 0.91, 0.717, 0.024, 0.0`, using BasicGuider.
+  [Publisher](https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA).
+
+The new variants share the existing W4A8 GPTQ text-only Qwen 3.5 9B
+encoder and Flux 2 small VAE. The four new assets have pinned Hugging Face
+revisions and published SHA-256 digests. Workflow substitution was verified
+offline. Pod installation, inference and A5000 performance are unverified.
+
 # Ideogram 4.6 INT8 DMD2 2 Step — 21 December 2026
 
 Added `ideogram-4-6-int8-dmd2-2-step.json`, ID `4096d0c13465476387308649e88bf18e`,
