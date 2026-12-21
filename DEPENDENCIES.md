@@ -1,3 +1,14 @@
+# Krea 2 Turbo OpenPose FP8 10 Step — 21 December 2026
+
+The [source workflow](https://huggingface.co/thedeoxen/Krea-2-pose-controlnet/blob/1da9762ca46e6c9e4014b309bf0147889f10982a/krea2_controlnet_pose.json)
+uses DWPose to extract a skeleton from a photo. Artflow supplies a colored
+skeleton directly, with dimensions shared by the reference and latent.
+The pinned Ostris patch uses KV cache and both encoders use image1 with
+index_timestep_zero. The original FP8 UNet, FP8 Qwen3-VL 4B encoder and
+Qwen Image VAE are already in the manifest. Only the pose LoRA is applied,
+at strength 1 by default, with 10 Euler/simple steps and CFG 1. No depth
+adapter or four-step acceleration LoRA is used. Live testing pending.
+
 # MOSS depth conditioning — 21 December 2026
 
 All 14 MOSS image workflows and both dedicated OpenPose experiments include

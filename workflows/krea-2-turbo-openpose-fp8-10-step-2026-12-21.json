@@ -1,0 +1,187 @@
+{
+  "name": "Krea 2 Turbo OpenPose FP8 10 Step (2026-12-21)",
+  "workflow": {
+    "1": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    "2": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "krea2_turbo_fp8_scaled.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
+    },
+    "6": {
+      "class_type": "EmptyLatentImage",
+      "inputs": {
+        "width": "API_WIDTH",
+        "height": "API_HEIGHT",
+        "batch_size": 1
+      }
+    },
+    "7": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "32",
+          0
+        ],
+        "positive": [
+          "21",
+          0
+        ],
+        "negative": [
+          "24",
+          0
+        ],
+        "latent_image": [
+          "6",
+          0
+        ],
+        "seed": 42,
+        "steps": 10,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      }
+    },
+    "8": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "7",
+          0
+        ],
+        "vae": [
+          "1",
+          0
+        ]
+      }
+    },
+    "9": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "8",
+          0
+        ],
+        "filename_prefix": "krea2_turbo_openpose"
+      }
+    },
+    "21": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "34",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "24": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "35",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "25": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "API_INPUT_IMAGE"
+      }
+    },
+    "28": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "25",
+          0
+        ],
+        "upscale_method": "nearest-exact",
+        "crop": "disabled",
+        "width": "API_WIDTH",
+        "height": "API_HEIGHT"
+      }
+    },
+    "32": {
+      "class_type": "LoraLoaderModelOnly",
+      "inputs": {
+        "model": [
+          "33",
+          0
+        ],
+        "lora_name": "krea2_turbo_openpose_controlnet.safetensors",
+        "strength_model": 1.0
+      }
+    },
+    "33": {
+      "class_type": "Krea2OstrisEditModelPatch",
+      "inputs": {
+        "model": [
+          "2",
+          0
+        ],
+        "kv_cache": true
+      }
+    },
+    "34": {
+      "class_type": "TextEncodeKrea2OstrisEdit",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "vae": [
+          "1",
+          0
+        ],
+        "image1": [
+          "28",
+          0
+        ],
+        "prompt": "API_POSITIVE_PROMPT"
+      }
+    },
+    "35": {
+      "class_type": "TextEncodeKrea2OstrisEdit",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "vae": [
+          "1",
+          0
+        ],
+        "image1": [
+          "28",
+          0
+        ],
+        "prompt": "API_NEGATIVE_PROMPT"
+      }
+    }
+  },
+  "parameter_defaults": {
+    "API_WIDTH": 1024,
+    "API_HEIGHT": 1024,
+    "API_POSITIVE_PROMPT": "A high-resolution render of a futuristic cyber-ninja in a low-profile stealth pose. The suit is matte black with subtle blue and red LED accents. It holds two glowing plasma katanas low to the ground. The character is balanced on a high-rise ledge overlooking a rain-slicked cyberpunk megacity at night. Style: Cyberpunk aesthetics, realistic rendering, dramatic lighting.",
+    "API_NEGATIVE_PROMPT": ""
+  },
+  "id": "8892ed3000f34850a77e1603d7d207ae"
+}

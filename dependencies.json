@@ -943,6 +943,15 @@
       "size_bytes": 290254336,
       "approx_gb": 0.29,
       "review": null
+    },
+    "models/loras/krea2_turbo_openpose_controlnet.safetensors": {
+      "url": "https://huggingface.co/thedeoxen/Krea-2-pose-controlnet/resolve/1da9762ca46e6c9e4014b309bf0147889f10982a/krea2_turbo_openpose_controlnet.safetensors",
+      "source": "https://huggingface.co/thedeoxen/Krea-2-pose-controlnet/blob/1da9762ca46e6c9e4014b309bf0147889f10982a/krea2_turbo_openpose_controlnet.safetensors",
+      "revision": "1da9762ca46e6c9e4014b309bf0147889f10982a",
+      "sha256": "0ddc3aafce4abdf7af3309b2f00c1bacdf15df1f2b4fb7adc9ff71795da90ecf",
+      "size_bytes": 228587504,
+      "approx_gb": 0.229,
+      "review": null
     }
   },
   "custom_nodes": {
@@ -1060,6 +1069,15 @@
           "sha256": "0592defd8ee6555b8c02bd9b287514849b1d46f579f47f8c7f711e6411f89587"
         }
       }
+    },
+    "ComfyUI-Krea2-Ostris-Edit": {
+      "repo": "https://github.com/ostris/ComfyUI-Krea2-Ostris-Edit",
+      "commit": "7756566160c4a1b24bb1bd9f0ff3ced1a83d7547",
+      "nodes": [
+        "Krea2OstrisEditModelPatch",
+        "TextEncodeKrea2OstrisEdit"
+      ],
+      "review": null
     }
   },
   "core_nodes": {
@@ -1135,7 +1153,8 @@
     "JsonExtractString": "https://github.com/Comfy-Org/ComfyUI/blob/a277b5bf213e8a44fa34817b7770b54f86ef4cea/comfy_extras/nodes_string.py",
     "MiniMaxH3ImageConditioning": "https://github.com/Comfy-Org/ComfyUI/blob/a277b5bf213e8a44fa34817b7770b54f86ef4cea/comfy_extras/nodes_minimax_h3.py",
     "PreviewImage": "https://github.com/Comfy-Org/ComfyUI/blob/master/nodes.py",
-    "TextEncodeMOSSImageEdit": "https://github.com/Comfy-Org/ComfyUI/blob/master/comfy_extras/nodes_moss_image.py"
+    "TextEncodeMOSSImageEdit": "https://github.com/Comfy-Org/ComfyUI/blob/master/comfy_extras/nodes_moss_image.py",
+    "FluxKontextMultiReferenceLatentMethod": "https://github.com/Comfy-Org/ComfyUI/blob/master/comfy_extras/nodes_flux.py"
   },
   "workflows": {
     "moss-sft-openpose-30-step-experimental-2026-12-21.json": {
@@ -1345,6 +1364,9 @@
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
         "models/loras/moss_image_sft_depth_control_lora.safetensors"
       ]
+    },
+    "krea-2-turbo-openpose-fp8-10-step-2026-12-21.json": {
+      "name": "Krea 2 Turbo OpenPose FP8 10 Step (2026-12-21)"
     }
   }
 }
