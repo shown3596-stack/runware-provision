@@ -46,15 +46,6 @@
       "approx_gb": 5.414,
       "review": null
     },
-    "models/diffusion_models/kromoss_int8_convrot_OPD-priming.safetensors": {
-      "url": "https://huggingface.co/lodestones/Kromoss/resolve/6aa0ae3503a073dc1b23d506a188972cc3cb8972/diffusion_models/kromoss_int8_convrot_OPD-priming.safetensors",
-      "source": "https://huggingface.co/lodestones/Kromoss/blob/6aa0ae3503a073dc1b23d506a188972cc3cb8972/diffusion_models/kromoss_int8_convrot_OPD-priming.safetensors",
-      "revision": "6aa0ae3503a073dc1b23d506a188972cc3cb8972",
-      "sha256": "25adb080a562b0f47ed240ca3504c1c89512186d38dc43311e288b6ac0fd96dd",
-      "size_bytes": 5413698958,
-      "approx_gb": 5.414,
-      "review": null
-    },
     "models/loras/opd-priming-8-steps-dmd-lora_cfg-static_46000.safetensors": {
       "url": "https://huggingface.co/lodestones/Kromoss/resolve/6aa0ae3503a073dc1b23d506a188972cc3cb8972/experimental/opd-priming-8-steps-dmd-lora_cfg-static_46000.safetensors",
       "source": "https://huggingface.co/lodestones/Kromoss/blob/6aa0ae3503a073dc1b23d506a188972cc3cb8972/experimental/opd-priming-8-steps-dmd-lora_cfg-static_46000.safetensors",

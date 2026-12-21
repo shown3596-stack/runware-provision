@@ -1,3 +1,9 @@
+# Kromoss V3 INT8 four-step removal — 21 December 2026
+
+Removed the INT8 46K four-step workflow and its exclusive INT8 OPD-priming
+diffusion checkpoint declaration. The BF16 V3 46K eight-step workflow and
+shared 46K LoRA remain selected options. Installed model files are not affected.
+
 # Kromoss V3 BF16 46K 8 Step — 21 December 2026
 
 Added `kromoss-v3-bf16-46k-8-step-2026-12-21.json`
