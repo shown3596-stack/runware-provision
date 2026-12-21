@@ -1,3 +1,18 @@
+# Ideogram 4.6 INT8 DMD2 2 Step — 21 December 2026
+
+Added `ideogram-4-6-int8-dmd2-2-step.json`, ID `4096d0c13465476387308649e88bf18e`,
+derived from the INT8 text-to-image workflow. It applies the converted DMD2
+LoRA to the diffusion model at strength 1.0 and uses two Euler steps with
+the native Ideogram scheduler. Magic Prompt defaults to disabled.
+
+The [ComfyUI conversion](https://huggingface.co/siraxe/FUSION_ideogram_4.6)
+of [Linoy's DMD2 adapter](https://huggingface.co/linoyts/Ideogram-4.6-dev-DMD2-2steps)
+is pinned at revision `5d7278e833eb93a53bf3540aa25598399ad7cfa7`.
+File `Ideogram46_dev_DMD2_2steps_comfy.safetensors` has 140,395,160 bytes
+and published SHA-256 `da3ca8f565a96e2c4d94346a4f7185c41089b8da043174caef8583385201f721`.
+The base model, text encoder and VAE are shared. Workflow substitution
+was validated offline; the two-step INT8 combination awaits GPU testing.
+
 # Juggernaut MOSS Turbo V1 INT8 — 16 December 2026
 
 Added `juggernaut-moss-turbo-v1-int8.json` (ID `8da232c4581b4ea4a533353caf0d457a`).
