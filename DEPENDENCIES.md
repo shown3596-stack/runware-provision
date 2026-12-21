@@ -1,3 +1,12 @@
+# Original Kromoss restored as a new entry — 21 December 2026
+
+Added `kromoss-original-bf16-11k-dmd2-8-step-2026-12-21.json`, ID
+`486f7e7bbb5e4f4ca113d24df4c49420`. The original 11K BF16 model,
+DMD2 strength 1, eight Euler/simple steps, CFG 2, full W4A8 encoder,
+Flux 2 VAE and Comfy Kitchen attention match the pre-V3 graph. The
+selectable MOSSFET V2 decoder remains available with Flux 2 as default.
+The model dependencies are already pinned. Offline validation passed.
+
 # Selectable MOSS VAE — 21 December 2026
 
 All 13 MOSS text-to-image workflows now expose a VAE choice through
