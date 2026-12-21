@@ -1163,7 +1163,11 @@
     "moss-image-sft-4-step.json": {
       "name": "MOSS Image SFT 4 Step",
       "custom_nodes": [],
-      "review": []
+      "review": [],
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors",
+        "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
+      ]
     },
     "ltx-2-3-image-to-video.json": {
       "name": "LTX 2.3 Image to Video",
@@ -1217,7 +1221,9 @@
       "extra_models": [
         "models/rapid_moss/lodestones-8step/lora.safetensors",
         "models/rapid_moss/lodestones-8step/time_embedding.safetensors",
-        "models/rapid_moss/lodestones-8step/dataspace.safetensors"
+        "models/rapid_moss/lodestones-8step/dataspace.safetensors",
+        "models/loras/moss_image_sft_pose_control_lora.safetensors",
+        "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
       ]
     },
     "sharp-basic-image-to-gaussian-splat.json": {
@@ -1230,6 +1236,85 @@
       "name": "InfiniSplat Image to Gaussian Splat",
       "extra_models": [
         "models/infinisplat/checkpoints/infinisplat_rgb.ckpt"
+      ]
+    },
+    "dirty-moss-v3-int8-2026-12-21.json": {
+      "name": "Dirty Moss V3 INT8 (2026-12-21)",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors",
+        "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
+      ]
+    },
+    "juggernaut-moss-turbo-v1-int8.json": {
+      "name": "Juggernaut MOSS Turbo V1 INT8",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors",
+        "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
+      ]
+    },
+    "juggernaut-moss-turbo.json": {
+      "name": "Juggernaut Moss Turbo",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors",
+        "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
+      ]
+    },
+    "kromoss-bf16-11000-dmd2-8-step.json": {
+      "name": "Kromoss BF16 11000 DMD2 8 Step",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors"
+      ]
+    },
+    "kromoss-original-bf16-11k-dmd2-8-step-2026-12-21.json": {
+      "name": "Kromoss Original BF16 11K DMD2 8 Step (2026-12-21)",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors"
+      ]
+    },
+    "kromoss-v3-bf16-12k-8-step-2026-12-21.json": {
+      "name": "Kromoss V3 BF16 12K 8 Step (2026-12-21)",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors"
+      ]
+    },
+    "kromoss-v3-bf16-12k-8-step-mossfet-v2-2026-12-21.json": {
+      "name": "Kromoss V3 BF16 12K 8 Step MOSSFET V2 (2026-12-21)",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors"
+      ]
+    },
+    "kromoss-v3-bf16-46k-8-step-2026-12-21.json": {
+      "name": "Kromoss V3 BF16 46K 8 Step (2026-12-21)",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors"
+      ]
+    },
+    "moss-image-base-dmd-8-step.json": {
+      "name": "MOSS Image Base DMD 8 Step",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors",
+        "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
+      ]
+    },
+    "moss-image-sft-21k-2-step-2026-12-21.json": {
+      "name": "MOSS Image SFT 21K 2 Step (2026-12-21)",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors",
+        "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
+      ]
+    },
+    "moss-image-sft-30k-4-step-cfg-experimental.json": {
+      "name": "MOSS Image SFT 30K 4 Step CFG Experimental",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors",
+        "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
+      ]
+    },
+    "moss-image-sft-60k-4-step-2026-12-21.json": {
+      "name": "MOSS Image SFT 60K 4 Step (2026-12-21)",
+      "extra_models": [
+        "models/loras/moss_image_sft_pose_control_lora.safetensors",
+        "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
       ]
     }
   }

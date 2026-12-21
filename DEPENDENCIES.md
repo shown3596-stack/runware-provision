@@ -1,3 +1,12 @@
+# Optional MOSS OpenPose — 21 December 2026
+
+Selecting any of the 14 standard MOSS image workflows includes the pinned
+pose LoRA and full multimodal Qwen W4A8 encoder, even without either
+dedicated experiment. Shared files are downloaded once. Keep each original
+encoder for ordinary generation. The local helper adapts only opted-in jobs
+using ComfyUI core TextEncodeMOSSImageEdit and a skeleton image. No pose
+detector is needed. Compatibility with each fine-tune needs GPU testing.
+
 # MOSS SFT OpenPose experiments — 21 December 2026
 
 Both workflows take a colored OpenPose skeleton on black, scaled to the
