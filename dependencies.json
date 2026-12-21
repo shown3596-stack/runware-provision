@@ -28,6 +28,24 @@
     "2026-11-25: Juggernaut Moss Turbo uses pinned creator INT8 model and DMD2 LoRA, Comfy-Org small VAE and shared INT8 MOSS encoder. All four payloads were downloaded and SHA-256 verified on the current Pod; GPU execution and fresh-Pod provisioning remain unverified."
   ],
   "models": {
+    "models/loras/opd-priming-8-steps-dmd-lora_cfg-ramp-neg_12000.safetensors": {
+      "url": "https://huggingface.co/lodestones/Kromoss/resolve/6aa0ae3503a073dc1b23d506a188972cc3cb8972/experimental/opd-priming-8-steps-dmd-lora_cfg-ramp-neg_12000.safetensors",
+      "source": "https://huggingface.co/lodestones/Kromoss/blob/6aa0ae3503a073dc1b23d506a188972cc3cb8972/experimental/opd-priming-8-steps-dmd-lora_cfg-ramp-neg_12000.safetensors",
+      "revision": "6aa0ae3503a073dc1b23d506a188972cc3cb8972",
+      "sha256": "0d73315607aaac118bf68951b75f6429c7b47a88284bd33d9a98c6c21ed7583d",
+      "size_bytes": 1189176800,
+      "approx_gb": 1.189,
+      "review": null
+    },
+    "models/vae/mossfet_v2.safetensors": {
+      "url": "https://huggingface.co/wertz6969/MOSSFET/resolve/fd1933f38fb7c30c7e9a466d490d5d66c2fb47d2/mossfet_v2.safetensors",
+      "source": "https://huggingface.co/wertz6969/MOSSFET/blob/fd1933f38fb7c30c7e9a466d490d5d66c2fb47d2/mossfet_v2.safetensors",
+      "revision": "fd1933f38fb7c30c7e9a466d490d5d66c2fb47d2",
+      "sha256": "72a73de0f92d9bc916cc4dfe50d901059d4cbff23fa1782a053637bd01070812",
+      "size_bytes": 933561596,
+      "approx_gb": 0.934,
+      "review": null
+    },
     "models/diffusion_models/kromoss_bf16_OPD-priming.safetensors": {
       "url": "https://huggingface.co/lodestones/Kromoss/resolve/6aa0ae3503a073dc1b23d506a188972cc3cb8972/diffusion_models/kromoss_bf16_OPD-priming.safetensors",
       "source": "https://huggingface.co/lodestones/Kromoss/blob/6aa0ae3503a073dc1b23d506a188972cc3cb8972/diffusion_models/kromoss_bf16_OPD-priming.safetensors",
@@ -901,6 +919,20 @@
     }
   },
   "custom_nodes": {
+    "MOSSFET": {
+      "repo": "https://huggingface.co/wertz6969/MOSSFET",
+      "commit": "fd1933f38fb7c30c7e9a466d490d5d66c2fb47d2",
+      "nodes": [
+        "MOSSFETVAELoader"
+      ],
+      "review": null,
+      "files": {
+        "__init__.py": {
+          "url": "https://huggingface.co/wertz6969/MOSSFET/resolve/fd1933f38fb7c30c7e9a466d490d5d66c2fb47d2/comfyui_mossfet.py",
+          "sha256": "b0e9882112fd55248ed408f9e0577fbfbe0afd2a6028cdbc3796c26f9040d8ae"
+        }
+      }
+    },
     "ComfyUI-Panorama-Stickers": {
       "repo": "https://github.com/nomadoor/ComfyUI-Panorama-Stickers.git",
       "commit": "ef900eb1a0e5b4b104a562ba91ae744d5f22608c",

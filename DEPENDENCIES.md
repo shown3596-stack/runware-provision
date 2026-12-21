@@ -1,3 +1,28 @@
+# Kromoss V3 12K and MOSSFET V2 — 21 December 2026
+
+Added `kromoss-v3-bf16-12k-8-step-2026-12-21.json`
+(ID `96a2d1c50b274dbb81947827fc856df2`) and
+`kromoss-v3-bf16-12k-8-step-mossfet-v2-2026-12-21.json`
+(ID `2791c2c04f244f5ba26680966ab79e0b`). Both retain the BF16 V3
+publisher-style graph with eight Euler/simple steps, CFG 1, the full
+W4A8 encoder and the 12K CFG-ramp-negative DMD LoRA at strength 1.
+The second uses the full MOSSFET V2 decoder for comparison.
+
+- [12K DMD LoRA](https://huggingface.co/lodestones/Kromoss/blob/main/experimental/README.md),
+  revision `6aa0ae3503a073dc1b23d506a188972cc3cb8972`, 1,189,176,800 bytes,
+  SHA-256 `0d73315607aaac118bf68951b75f6429c7b47a88284bd33d9a98c6c21ed7583d`.
+- [MOSSFET V2](https://huggingface.co/wertz6969/MOSSFET),
+  revision `fd1933f38fb7c30c7e9a466d490d5d66c2fb47d2`, 933,561,596 bytes,
+  SHA-256 `72a73de0f92d9bc916cc4dfe50d901059d4cbff23fa1782a053637bd01070812`.
+  The author's `comfyui_mossfet.py` is installed as the pinned MOSSFET
+  custom-node package's `__init__.py`. Its `MOSSFETVAELoader` loads the
+  added decoder blocks through native ComfyUI VAE management, using
+  the runtime's existing Torch and ComfyUI dependencies.
+
+The custom loader was reviewed and syntax-checked, and workflow substitution
+and provisioning were validated offline. Live node registration, decoder
+execution and image quality remain unverified.
+
 # Kromoss V3 INT8 four-step removal — 21 December 2026
 
 Removed the INT8 46K four-step workflow and its exclusive INT8 OPD-priming
