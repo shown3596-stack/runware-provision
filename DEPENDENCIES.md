@@ -1,3 +1,21 @@
+# Kromoss V3 BF16 46K 8 Step — 21 December 2026
+
+Added `kromoss-v3-bf16-46k-8-step-2026-12-21.json`
+(ID `332e4533d2c24032ba26bc599d1bf35a`), matching the settings in
+the [publisher's simple ComfyUI graph](https://huggingface.co/lodestones/Kromoss/blob/6aa0ae3503a073dc1b23d506a188972cc3cb8972/kromoss_simple_workflow.json).
+The older 11K model and DMD2 LoRA are replaced with the recommended V3
+OPD-priming BF16 model and 46K static-CFG DMD LoRA at strength 1.
+The eight Euler/simple steps, CFG 1, full W4A8 Qwen encoder, full Flux 2 VAE,
+and Comfy Kitchen attention backend follow the publisher graph. Artflow
+provides dimensions and automatic seeds through its existing API controls.
+
+The BF16 checkpoint is pinned at revision `6aa0ae3503a073dc1b23d506a188972cc3cb8972`,
+size 10,164,655,808 bytes, published SHA-256
+`9aaf2388ea79a4fcf08fc64a39ce1523fa39b96dcdcfcb8ad04cd614b0bfe612`.
+The other weights are shared with the existing library. Substitution and
+provisioning checks are offline; GPU performance and image quality remain
+unverified.
+
 # Dirty Moss V3 INT8 — 21 December 2026
 
 Added `dirty-moss-v3-int8-2026-12-21.json` (ID `05b657e1d7f54c60a674f93ba72888f9`),
