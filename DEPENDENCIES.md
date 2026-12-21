@@ -1,3 +1,18 @@
+# Dirty Moss V3 INT8 — 21 December 2026
+
+Added `dirty-moss-v3-int8-2026-12-21.json` (ID `05b657e1d7f54c60a674f93ba72888f9`),
+using the native MOSS text-to-image graph with the author's preferred
+25 ER SDE/simple steps, CFG 2.5, native shift 5, and 1152 × 1440 defaults.
+It shares the W4A8 text-only Qwen 3.5 9B encoder and Flux 2 small VAE.
+
+The [V3 INT8 checkpoint](https://civarchive.com/models/3015644?modelVersionId=3511181)
+is available from the Hugging Face mirror `plagiarism/stash2`, pinned at
+`0d222fb33508f293073ff33d1d04efc6cfbf0b42`. Its 5,413,715,446-byte file
+`Dirty-MossV3-CONVROT8.safetensors` has published SHA-256
+`e8113cc0bba8b8987f5b144efc89b4865d893f57b936d7d7dd6674cc1f902f5e`,
+matching the Civitai archive. Workflow substitution was checked offline;
+installation and GPU inference remain unverified.
+
 # MOSS turbo workflows — 21 December 2026
 
 Added three dated text-to-image variants for comparison with the earlier

@@ -28,6 +28,15 @@
     "2026-11-25: Juggernaut Moss Turbo uses pinned creator INT8 model and DMD2 LoRA, Comfy-Org small VAE and shared INT8 MOSS encoder. All four payloads were downloaded and SHA-256 verified on the current Pod; GPU execution and fresh-Pod provisioning remain unverified."
   ],
   "models": {
+    "models/diffusion_models/Dirty-MossV3-CONVROT8.safetensors": {
+      "url": "https://huggingface.co/plagiarism/stash2/resolve/0d222fb33508f293073ff33d1d04efc6cfbf0b42/Dirty-MossV3-CONVROT8.safetensors",
+      "source": "https://huggingface.co/plagiarism/stash2/blob/0d222fb33508f293073ff33d1d04efc6cfbf0b42/Dirty-MossV3-CONVROT8.safetensors",
+      "revision": "0d222fb33508f293073ff33d1d04efc6cfbf0b42",
+      "sha256": "e8113cc0bba8b8987f5b144efc89b4865d893f57b936d7d7dd6674cc1f902f5e",
+      "size_bytes": 5413715446,
+      "approx_gb": 5.414,
+      "review": null
+    },
     "models/diffusion_models/kromoss_int8_convrot_OPD-priming.safetensors": {
       "url": "https://huggingface.co/lodestones/Kromoss/resolve/6aa0ae3503a073dc1b23d506a188972cc3cb8972/diffusion_models/kromoss_int8_convrot_OPD-priming.safetensors",
       "source": "https://huggingface.co/lodestones/Kromoss/blob/6aa0ae3503a073dc1b23d506a188972cc3cb8972/diffusion_models/kromoss_int8_convrot_OPD-priming.safetensors",
