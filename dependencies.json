@@ -916,6 +916,24 @@
       "approx_gb": 5.414,
       "review": null,
       "verified_date": "2026-12-16"
+    },
+    "models/diffusion_models/moss_image_sft_int8_convrot.safetensors": {
+      "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/diffusion_models/moss_image_sft_int8_convrot.safetensors",
+      "source": "https://huggingface.co/Comfy-Org/MOSS-Image/blob/2929efe3cdd506c0a430bcfca70a9a8d805cc095/diffusion_models/moss_image_sft_int8_convrot.safetensors",
+      "revision": "2929efe3cdd506c0a430bcfca70a9a8d805cc095",
+      "sha256": "b4d1475bc7eeffd7b809e82ea13a1fba1fb85c4e18365af3813722faa5c0fe4f",
+      "size_bytes": 5413698958,
+      "approx_gb": 5.414,
+      "review": null
+    },
+    "models/loras/moss_image_sft_pose_control_lora.safetensors": {
+      "url": "https://huggingface.co/thedeoxen/MOSS-Image-pose-control-lora/resolve/95021788ef0c22f0baa64c0a95d7c17a3b7c1d0a/moss_image_sft_pose_control_lora.safetensors",
+      "source": "https://huggingface.co/thedeoxen/MOSS-Image-pose-control-lora/blob/95021788ef0c22f0baa64c0a95d7c17a3b7c1d0a/moss_image_sft_pose_control_lora.safetensors",
+      "revision": "95021788ef0c22f0baa64c0a95d7c17a3b7c1d0a",
+      "sha256": "2063c9bff0563d256cadf4bd02c185a2622aa2746ca60e1fc2daa40457d9c732",
+      "size_bytes": 290254336,
+      "approx_gb": 0.29,
+      "review": null
     }
   },
   "custom_nodes": {
@@ -1107,9 +1125,16 @@
     "PreviewGaussianSplat": "https://github.com/Comfy-Org/ComfyUI/blob/master/comfy_extras/nodes_load_3d.py",
     "JsonExtractString": "https://github.com/Comfy-Org/ComfyUI/blob/a277b5bf213e8a44fa34817b7770b54f86ef4cea/comfy_extras/nodes_string.py",
     "MiniMaxH3ImageConditioning": "https://github.com/Comfy-Org/ComfyUI/blob/a277b5bf213e8a44fa34817b7770b54f86ef4cea/comfy_extras/nodes_minimax_h3.py",
-    "PreviewImage": "https://github.com/Comfy-Org/ComfyUI/blob/master/nodes.py"
+    "PreviewImage": "https://github.com/Comfy-Org/ComfyUI/blob/master/nodes.py",
+    "TextEncodeMOSSImageEdit": "https://github.com/Comfy-Org/ComfyUI/blob/master/comfy_extras/nodes_moss_image.py"
   },
   "workflows": {
+    "moss-sft-openpose-30-step-experimental-2026-12-21.json": {
+      "name": "MOSS SFT OpenPose 30 Step Experimental (2026-12-21)"
+    },
+    "moss-sft-openpose-60k-4-step-experimental-2026-12-21.json": {
+      "name": "MOSS SFT OpenPose 60K 4 Step Experimental (2026-12-21)"
+    },
     "qwen-2512.json": {
       "name": "Qwen 2512",
       "custom_nodes": [],

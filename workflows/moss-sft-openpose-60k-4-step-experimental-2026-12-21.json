@@ -1,0 +1,240 @@
+{
+  "name": "MOSS SFT OpenPose 60K 4 Step Experimental (2026-12-21)",
+  "workflow": {
+    "1": {
+      "inputs": {
+        "unet_name": "moss_image_sft_bf16.safetensors",
+        "weight_dtype": "default"
+      },
+      "class_type": "UNETLoader",
+      "_meta": {
+        "title": "Load MOSS-Image-SFT (bf16, Comfy-Org file)"
+      }
+    },
+    "3": {
+      "class_type": "TextEncodeMOSSImageEdit",
+      "inputs": {
+        "clip": [
+          "10",
+          0
+        ],
+        "vae": [
+          "18",
+          0
+        ],
+        "prompt": "API_POSITIVE_PROMPT",
+        "edit_format": "ai-toolkit",
+        "image_strength": 1.0,
+        "images.image_0": [
+          "4",
+          0
+        ]
+      }
+    },
+    "6": {
+      "inputs": {
+        "width": "API_WIDTH",
+        "height": "API_HEIGHT",
+        "batch_size": 1
+      },
+      "class_type": "EmptyFlux2LatentImage",
+      "_meta": {
+        "title": "Empty Flux 2 Latent"
+      }
+    },
+    "7": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "14",
+          0
+        ],
+        "guider": [
+          "13",
+          0
+        ],
+        "sampler": [
+          "15",
+          0
+        ],
+        "sigmas": [
+          "16",
+          0
+        ],
+        "latent_image": [
+          "6",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "MOSS SFT 60K sampling"
+      }
+    },
+    "8": {
+      "inputs": {
+        "samples": [
+          "7",
+          0
+        ],
+        "vae": [
+          "18",
+          0
+        ]
+      },
+      "class_type": "VAEDecode",
+      "_meta": {
+        "title": "VAE Decode"
+      }
+    },
+    "9": {
+      "inputs": {
+        "filename_prefix": "moss-sft-openpose-60k-4step",
+        "images": [
+          "8",
+          0
+        ]
+      },
+      "class_type": "SaveImage",
+      "_meta": {
+        "title": "Save Image"
+      }
+    },
+    "10": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3.5_9b_w4a8_gptq.safetensors",
+        "type": "moss_image",
+        "device": "default"
+      }
+    },
+    "11": {
+      "inputs": {
+        "vae_name": "flux2-vae_small.safetensors"
+      },
+      "class_type": "VAELoader",
+      "_meta": {
+        "title": "Load FLUX.2 VAE"
+      }
+    },
+    "12": {
+      "inputs": {
+        "lora_name": "moss_sft_4step_rank_64_lora_chk00060000_comfyui.safetensors",
+        "strength_model": 1,
+        "model": [
+          "1",
+          0
+        ]
+      },
+      "class_type": "LoraLoaderModelOnly",
+      "_meta": {
+        "title": "MOSS SFT 60K 4-step LoRA (strength 1.0)"
+      }
+    },
+    "13": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "conditioning": [
+          "3",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "Basic guider (CFG 1)"
+      }
+    },
+    "14": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 0
+      },
+      "_meta": {
+        "title": "Random noise"
+      }
+    },
+    "15": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "euler"
+      },
+      "_meta": {
+        "title": "Euler sampler"
+      }
+    },
+    "16": {
+      "class_type": "ManualSigmas",
+      "inputs": {
+        "sigmas": "1.0, 0.91, 0.717, 0.024, 0.0"
+      },
+      "_meta": {
+        "title": "MOSS 4-step schedule"
+      }
+    },
+    "17": {
+      "inputs": {
+        "vae_name": "mossfet_v2.safetensors"
+      },
+      "class_type": "MOSSFETVAELoader",
+      "_meta": {
+        "title": "Load MOSSFET VAE"
+      }
+    },
+    "18": {
+      "inputs": {
+        "switch": "API_VAE",
+        "on_false": [
+          "11",
+          0
+        ],
+        "on_true": [
+          "17",
+          0
+        ]
+      },
+      "class_type": "ComfySwitchNode",
+      "_meta": {
+        "title": "Select VAE"
+      }
+    },
+    "2": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "API_INPUT_IMAGE"
+      }
+    },
+    "4": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "2",
+          0
+        ],
+        "width": "API_WIDTH",
+        "height": "API_HEIGHT",
+        "upscale_method": "nearest-exact",
+        "crop": "disabled"
+      }
+    },
+    "5": {
+      "class_type": "LoraLoaderModelOnly",
+      "inputs": {
+        "model": [
+          "12",
+          0
+        ],
+        "lora_name": "moss_image_sft_pose_control_lora.safetensors",
+        "strength_model": 1.0
+      }
+    }
+  },
+  "parameter_defaults": {
+    "API_POSITIVE_PROMPT": "Full-length studio photograph of an adult dancer in a cobalt blue tracksuit and white sneakers against a warm grey seamless backdrop, soft directional light.",
+    "API_WIDTH": 1024,
+    "API_HEIGHT": 1024,
+    "API_VAE": "Flux 2"
+  },
+  "id": "fe6a4f3180e644e28d3ed474886b93a5"
+}

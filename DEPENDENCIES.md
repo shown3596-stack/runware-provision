@@ -1,3 +1,18 @@
+# MOSS SFT OpenPose experiments — 21 December 2026
+
+Both workflows take a colored OpenPose skeleton on black, scaled to the
+output dimensions. Match the aspect ratio to avoid stretching. Both use
+ComfyUI core TextEncodeMOSSImageEdit, full Qwen W4A8 and the
+[pose LoRA](https://huggingface.co/thedeoxen/MOSS-Image-pose-control-lora).
+No pose detector is required.
+
+- MOSS SFT OpenPose 30 Step Experimental uses INT8 ConvRot, Euler/simple and CFG 4.
+- MOSS SFT OpenPose 60K 4 Step Experimental uses BF16, the 60K distillation
+  LoRA, manual sigmas and CFG 1. Flux 2 is the default, with MOSSFET V2 optional.
+
+The INT8 checkpoint and pose LoRA use pinned publisher revisions and LFS
+hashes. Pose adherence and the combined LoRAs still need GPU verification.
+
 # Original Kromoss restored as a new entry — 21 December 2026
 
 Added `kromoss-original-bf16-11k-dmd2-8-step-2026-12-21.json`, ID
