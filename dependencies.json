@@ -952,6 +952,36 @@
       "size_bytes": 228587504,
       "approx_gb": 0.229,
       "review": null
+    },
+    "models/text_encoders/qwen3vl_8b_bf16.safetensors": {
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/aacf31a6d48e707f352ecba714cee0680da3479b/text_encoders/qwen3vl_8b_bf16.safetensors",
+      "source": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/aacf31a6d48e707f352ecba714cee0680da3479b/text_encoders/qwen3vl_8b_bf16.safetensors",
+      "revision": "aacf31a6d48e707f352ecba714cee0680da3479b",
+      "sha256": "68bdc82bc1b66851162ae656225e7e2068166b603db19bd5d5a3b90eb12669a9",
+      "size_bytes": 17534334616,
+      "approx_gb": 17.534,
+      "review": null,
+      "verified_date": "2026-12-22"
+    },
+    "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors": {
+      "url": "https://huggingface.co/MIUProject/VNCCS_PoseStudio_QI2.1/resolve/7bec8407e327be44d0b5dd75adb43341fe6919a4/VNCCS_QI2_PoseStudioV1.1.safetensors",
+      "source": "https://huggingface.co/MIUProject/VNCCS_PoseStudio_QI2.1/blob/7bec8407e327be44d0b5dd75adb43341fe6919a4/VNCCS_QI2_PoseStudioV1.1.safetensors",
+      "revision": "7bec8407e327be44d0b5dd75adb43341fe6919a4",
+      "sha256": "d03c0ca3dd47c0de4c26c9c56562d12e7c968442c9decbb14d4b16bd5db3843d",
+      "size_bytes": 159436408,
+      "approx_gb": 0.159,
+      "review": null,
+      "verified_date": "2026-12-22"
+    },
+    "models/loras/Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r128.safetensors": {
+      "url": "https://huggingface.co/Viggle/Qwen-Image-2.1-viggle-turbo/resolve/009a44a895ef85f7e643c80fdca9543795248867/Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r128.safetensors",
+      "source": "https://huggingface.co/Viggle/Qwen-Image-2.1-viggle-turbo/blob/009a44a895ef85f7e643c80fdca9543795248867/Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r128.safetensors",
+      "revision": "009a44a895ef85f7e643c80fdca9543795248867",
+      "sha256": "0c98591700346f9777051d4e6fa29aa94519abec0d85b1f1f672a2a3db8c94b3",
+      "size_bytes": 679604800,
+      "approx_gb": 0.68,
+      "review": null,
+      "verified_date": "2026-12-22"
     }
   },
   "custom_nodes": {
@@ -1060,7 +1090,8 @@
       "repo": "https://huggingface.co/Viggle/Qwen-Image-2.1-viggle-turbo",
       "commit": "009a44a895ef85f7e643c80fdca9543795248867",
       "nodes": [
-        "ViggleTurboSigmas"
+        "ViggleTurboSigmas",
+        "ViggleTurboLora"
       ],
       "review": null,
       "files": {
@@ -1367,6 +1398,18 @@
     },
     "krea-2-turbo-openpose-fp8-10-step-2026-12-21.json": {
       "name": "Krea 2 Turbo OpenPose FP8 10 Step (2026-12-21)"
+    },
+    "qwen-image-2-1-fisher-pose-25-step.json": {
+      "name": "Qwen Image 2.1 Fisher Pose 25 Step",
+      "custom_nodes": [],
+      "review": []
+    },
+    "qwen-image-2-1-fisher-pose-viggle-turbo-6-step.json": {
+      "name": "Qwen Image 2.1 Fisher Pose Viggle Turbo 6 Step",
+      "custom_nodes": [
+        "qwen21-viggle-sigmas"
+      ],
+      "review": []
     }
   }
 }

@@ -1060,3 +1060,7 @@ and CFG are editable. Defaults preserve the supplied 1152 × 896, eight Euler an
 simple steps and CFG 2. At CFG 2 the negative prompt can affect generation. The
 publisher recommends six steps and CFG 1 for the beta LoRA; the supplied settings
 are retained. The saved workflow and fresh-Pod provisioning have not been GPU tested.
+
+### Qwen Image 2.1 Fisher Pose experiments
+
+Both Artflow workflows use [Fisher Free Pose](https://github.com/Nuos/wf-ComfyUI-Fisher-Pose/tree/ab9d3b2c7ba2aac311a12a45dd73e246ac4d3711) image order and instructions, [VNCCS V1.1](https://huggingface.co/MIUProject/VNCCS_PoseStudio_QI2.1), the BF16 vision encoder and the INT8 base. Artflow supplies a shaded pose render and one character or pair photo. For standalone use replace artflow-character.png with the uploaded photo and prefix the prompt with “Draw character from image2. Repose the person in image2 to match image1. Preserve their appearance and the scene.” The baseline uses Euler simple at 25 steps and CFG 1. The experimental six-step variant adds [Viggle v0.3 rank 128](https://huggingface.co/Viggle/Qwen-Image-2.1-viggle-turbo) with its runtime LoRA and schedule. No Fisher editor installation is required.

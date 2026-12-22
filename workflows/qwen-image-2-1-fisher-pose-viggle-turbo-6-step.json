@@ -1,0 +1,229 @@
+{
+  "name": "Qwen Image 2.1 Fisher Pose Viggle Turbo 6 Step",
+  "workflow": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      },
+      "_meta": {
+        "title": "UNETLoader"
+      }
+    },
+    "2": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_8b_bf16.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      },
+      "_meta": {
+        "title": "CLIPLoader"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      },
+      "_meta": {
+        "title": "VAELoader"
+      }
+    },
+    "4": {
+      "class_type": "LoraLoaderModelOnly",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "lora_name": "VNCCS_QI2_PoseStudioV1.1.safetensors",
+        "strength_model": 1
+      },
+      "_meta": {
+        "title": "LoraLoaderModelOnly"
+      }
+    },
+    "5": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "API_INPUT_IMAGE"
+      },
+      "_meta": {
+        "title": "LoadImage"
+      }
+    },
+    "6": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "artflow-character.png"
+      },
+      "_meta": {
+        "title": "LoadImage"
+      }
+    },
+    "7": {
+      "class_type": "TextEncodeQwenImage21",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ],
+        "prompt": "API_POSITIVE_PROMPT",
+        "negative_prompt": "",
+        "resolution": 1024,
+        "images.image_1": [
+          "5",
+          0
+        ],
+        "images.image_2": [
+          "6",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "TextEncodeQwenImage21"
+      }
+    },
+    "8": {
+      "class_type": "EmptyLatentImage",
+      "inputs": {
+        "width": "API_WIDTH",
+        "height": "API_HEIGHT",
+        "batch_size": 1
+      },
+      "_meta": {
+        "title": "EmptyLatentImage"
+      }
+    },
+    "9": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "14",
+          0
+        ],
+        "guider": [
+          "15",
+          0
+        ],
+        "sampler": [
+          "16",
+          0
+        ],
+        "sigmas": [
+          "13",
+          0
+        ],
+        "latent_image": [
+          "8",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "SamplerCustomAdvanced"
+      }
+    },
+    "10": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "9",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "VAEDecode"
+      }
+    },
+    "11": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "10",
+          0
+        ],
+        "filename_prefix": "FisherPose"
+      },
+      "_meta": {
+        "title": "SaveImage"
+      }
+    },
+    "12": {
+      "class_type": "ViggleTurboLora",
+      "inputs": {
+        "model": [
+          "4",
+          0
+        ],
+        "lora_name": "Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r128.safetensors",
+        "strength": 1
+      },
+      "_meta": {
+        "title": "ViggleTurboLora"
+      }
+    },
+    "13": {
+      "class_type": "ViggleTurboSigmas",
+      "inputs": {
+        "latent": [
+          "8",
+          0
+        ],
+        "nodes": "1.0, 0.9375, 0.875, 0.75, 0.5, 0.25"
+      },
+      "_meta": {
+        "title": "ViggleTurboSigmas"
+      }
+    },
+    "14": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 42
+      },
+      "_meta": {
+        "title": "RandomNoise"
+      }
+    },
+    "15": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "12",
+          0
+        ],
+        "conditioning": [
+          "7",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "BasicGuider"
+      }
+    },
+    "16": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "euler"
+      },
+      "_meta": {
+        "title": "KSamplerSelect"
+      }
+    }
+  },
+  "parameter_defaults": {
+    "API_POSITIVE_PROMPT": "Natural light, realistic detail.",
+    "API_WIDTH": 1024,
+    "API_HEIGHT": 1024
+  },
+  "id": "58ad65d1c8ae414f9437154c68ca1330"
+}
