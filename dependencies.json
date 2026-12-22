@@ -982,6 +982,15 @@
       "approx_gb": 0.68,
       "review": null,
       "verified_date": "2026-12-22"
+    },
+    "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors": {
+      "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+      "source": "https://huggingface.co/Comfy-Org/MOSS-Image/blob/2929efe3cdd506c0a430bcfca70a9a8d805cc095/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+      "revision": "2929efe3cdd506c0a430bcfca70a9a8d805cc095",
+      "sha256": "17a48b8c605dcffdedb92a2b887d18cf316505be90802717669fb6556098dcdf",
+      "size_bytes": 297382216,
+      "approx_gb": 0.297,
+      "review": null
     }
   },
   "custom_nodes": {
@@ -1191,13 +1200,15 @@
     "moss-sft-openpose-30-step-experimental-2026-12-21.json": {
       "name": "MOSS SFT OpenPose 30 Step Experimental (2026-12-21)",
       "extra_models": [
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "moss-sft-openpose-60k-4-step-experimental-2026-12-21.json": {
       "name": "MOSS SFT OpenPose 60K 4 Step Experimental (2026-12-21)",
       "extra_models": [
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "qwen-2512.json": {
@@ -1232,7 +1243,8 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "ltx-2-3-image-to-video.json": {
@@ -1290,7 +1302,8 @@
         "models/rapid_moss/lodestones-8step/dataspace.safetensors",
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "sharp-basic-image-to-gaussian-splat.json": {
@@ -1310,7 +1323,8 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "juggernaut-moss-turbo-v1-int8.json": {
@@ -1318,7 +1332,8 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "juggernaut-moss-turbo.json": {
@@ -1326,42 +1341,48 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "kromoss-bf16-11000-dmd2-8-step.json": {
       "name": "Kromoss BF16 11000 DMD2 8 Step",
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "kromoss-original-bf16-11k-dmd2-8-step-2026-12-21.json": {
       "name": "Kromoss Original BF16 11K DMD2 8 Step (2026-12-21)",
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "kromoss-v3-bf16-12k-8-step-2026-12-21.json": {
       "name": "Kromoss V3 BF16 12K 8 Step (2026-12-21)",
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "kromoss-v3-bf16-12k-8-step-mossfet-v2-2026-12-21.json": {
       "name": "Kromoss V3 BF16 12K 8 Step MOSSFET V2 (2026-12-21)",
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "kromoss-v3-bf16-46k-8-step-2026-12-21.json": {
       "name": "Kromoss V3 BF16 46K 8 Step (2026-12-21)",
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "moss-image-base-dmd-8-step.json": {
@@ -1369,7 +1390,8 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "moss-image-sft-21k-2-step-2026-12-21.json": {
@@ -1377,7 +1399,8 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "moss-image-sft-30k-4-step-cfg-experimental.json": {
@@ -1385,7 +1408,8 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "moss-image-sft-60k-4-step-2026-12-21.json": {
@@ -1393,7 +1417,8 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
-        "models/loras/moss_image_sft_depth_control_lora.safetensors"
+        "models/loras/moss_image_sft_depth_control_lora.safetensors",
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
       ]
     },
     "krea-2-turbo-openpose-fp8-10-step-2026-12-21.json": {
