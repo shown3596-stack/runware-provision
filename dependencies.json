@@ -991,6 +991,15 @@
       "size_bytes": 297382216,
       "approx_gb": 0.297,
       "review": null
+    },
+    "models/loras/moss_image_charref_v2.safetensors": {
+      "url": "https://huggingface.co/7err4/MOSS-Image-CharRef/resolve/70db7d88c478bff21c86a3709673d17655f6e162/moss_image_charref_v2.safetensors",
+      "source": "https://huggingface.co/7err4/MOSS-Image-CharRef/blob/70db7d88c478bff21c86a3709673d17655f6e162/moss_image_charref_v2.safetensors",
+      "revision": "70db7d88c478bff21c86a3709673d17655f6e162",
+      "sha256": "1a77e98228242d7ca79dd01df737d751f211f2ae676f16cce664987dbf0bac05",
+      "size_bytes": 148697656,
+      "approx_gb": 0.149,
+      "review": null
     }
   },
   "custom_nodes": {
@@ -1116,6 +1125,15 @@
       "nodes": [
         "Krea2OstrisEditModelPatch",
         "TextEncodeKrea2OstrisEdit"
+      ],
+      "review": null
+    },
+    "ComfyUI-MOSS-Image-Ostris-Edit": {
+      "repo": "https://github.com/ostris/ComfyUI-MOSS-Image-Ostris-Edit",
+      "commit": "8f9b50c0d2b28248ecd48a4d4905c815e726f146",
+      "nodes": [
+        "MOSSImageOstrisEditModelPatch",
+        "TextEncodeMOSSImageOstrisEdit"
       ],
       "review": null
     }
@@ -1333,7 +1351,11 @@
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
         "models/loras/moss_image_sft_depth_control_lora.safetensors",
-        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+        "models/loras/moss_image_charref_v2.safetensors"
+      ],
+      "custom_nodes": [
+        "ComfyUI-MOSS-Image-Ostris-Edit"
       ]
     },
     "juggernaut-moss-turbo.json": {
@@ -1342,7 +1364,11 @@
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
         "models/loras/moss_image_sft_depth_control_lora.safetensors",
-        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+        "models/loras/moss_image_charref_v2.safetensors"
+      ],
+      "custom_nodes": [
+        "ComfyUI-MOSS-Image-Ostris-Edit"
       ]
     },
     "kromoss-bf16-11000-dmd2-8-step.json": {
@@ -1382,7 +1408,11 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/loras/moss_image_sft_depth_control_lora.safetensors",
-        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+        "models/loras/moss_image_charref_v2.safetensors"
+      ],
+      "custom_nodes": [
+        "ComfyUI-MOSS-Image-Ostris-Edit"
       ]
     },
     "moss-image-base-dmd-8-step.json": {
@@ -1391,7 +1421,11 @@
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
         "models/loras/moss_image_sft_depth_control_lora.safetensors",
-        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+        "models/loras/moss_image_charref_v2.safetensors"
+      ],
+      "custom_nodes": [
+        "ComfyUI-MOSS-Image-Ostris-Edit"
       ]
     },
     "moss-image-sft-21k-2-step-2026-12-21.json": {
