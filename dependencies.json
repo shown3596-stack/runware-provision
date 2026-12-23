@@ -1413,7 +1413,11 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/loras/moss_image_sft_depth_control_lora.safetensors",
-        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+        "models/loras/moss_image_charref_v2.safetensors"
+      ],
+      "custom_nodes": [
+        "ComfyUI-MOSS-Image-Ostris-Edit"
       ]
     },
     "kromoss-v3-bf16-12k-8-step-mossfet-v2-2026-12-21.json": {
@@ -1421,7 +1425,11 @@
       "extra_models": [
         "models/loras/moss_image_sft_pose_control_lora.safetensors",
         "models/loras/moss_image_sft_depth_control_lora.safetensors",
-        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors"
+        "models/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+        "models/loras/moss_image_charref_v2.safetensors"
+      ],
+      "custom_nodes": [
+        "ComfyUI-MOSS-Image-Ostris-Edit"
       ]
     },
     "kromoss-v3-bf16-46k-8-step-2026-12-21.json": {
