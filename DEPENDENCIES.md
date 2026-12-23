@@ -11,17 +11,19 @@ Live inference and character fidelity comparison are pending.
 # MOSS Character reference v2 — experimental
 
 MOSS Image Base DMD 8 Step, all three Kromoss V3 BF16 variants (46K,
-12K and 12K MOSSFET V2), and both Juggernaut MOSS Turbo snapshots include the [CharRef v2 LoRA](https://huggingface.co/7err4/MOSS-Image-CharRef)
-and [Ostris Edit nodes](https://github.com/ostris/ComfyUI-MOSS-Image-Ostris-Edit)
-as optional runtime dependencies. The helper changes only submitted graphs.
-Use a single clear portrait. The adapter was trained on illustrations and
-photographic faces can drift. This path requires a ComfyUI build with native
-MOSS support. Check both Ostris classes in object_info after installation.
+12K and 12K MOSSFET V2), and both Juggernaut MOSS Turbo snapshots include
+the [CharRef v2 LoRA](https://huggingface.co/7err4/MOSS-Image-CharRef)
+as an optional runtime dependency. The helper adapts submitted graphs.
+Use native [TextEncodeMOSSImageEdit](https://github.com/Comfy-Org/ComfyUI/blob/master/comfy_extras/nodes_moss_image.py)
+in AI-Toolkit mode, which implements the isolated reference KV cache on
+ComfyUI 0.49.0. The previous Ostris model patch is incompatible with the
+current MOSS implementation (missing pe_embedder) and is no longer needed.
+The adapter was trained on illustrations and photographic faces can drift.
 
 Base bypasses DMD and uses 50 Euler steps, sgm_uniform, CFG 3 and core
-SkipLayerGuidanceDiTSimple on single layer 22. All accelerated variants retain their
-existing acceleration settings and VAE selection. All use KV caching, LoRA strength 1, the vision-capable
-encoder and an empty negative prompt. No live GPU verification yet.
+SkipLayerGuidanceDiTSimple on single layer 22. All accelerated variants retain
+their acceleration settings and VAE selection. All use LoRA strength 1,
+the vision-capable encoder and an empty negative prompt.
 
 # Krea 2 Turbo OpenPose FP8 10 Step — 21 December 2026
 
