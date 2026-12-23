@@ -1,5 +1,5 @@
 {
-  "name": "Qwen Image 2.1 Fisher Pose 25 Step",
+  "name": "Qwen Image 2.1 Base 25 Step (2026-12-23)",
   "workflow": {
     "1": {
       "class_type": "UNETLoader",
@@ -31,38 +31,6 @@
         "title": "VAELoader"
       }
     },
-    "4": {
-      "class_type": "LoraLoaderModelOnly",
-      "inputs": {
-        "model": [
-          "1",
-          0
-        ],
-        "lora_name": "VNCCS_QI2_PoseStudioV1.1.safetensors",
-        "strength_model": 1
-      },
-      "_meta": {
-        "title": "LoraLoaderModelOnly"
-      }
-    },
-    "5": {
-      "class_type": "LoadImage",
-      "inputs": {
-        "image": "API_INPUT_IMAGE"
-      },
-      "_meta": {
-        "title": "LoadImage"
-      }
-    },
-    "6": {
-      "class_type": "LoadImage",
-      "inputs": {
-        "image": "artflow-character.png"
-      },
-      "_meta": {
-        "title": "LoadImage"
-      }
-    },
     "7": {
       "class_type": "TextEncodeQwenImage21",
       "inputs": {
@@ -70,21 +38,9 @@
           "2",
           0
         ],
-        "vae": [
-          "3",
-          0
-        ],
         "prompt": "API_POSITIVE_PROMPT",
         "negative_prompt": "",
-        "resolution": 1024,
-        "images.image_1": [
-          "5",
-          0
-        ],
-        "images.image_2": [
-          "6",
-          0
-        ]
+        "resolution": 1024
       },
       "_meta": {
         "title": "TextEncodeQwenImage21"
@@ -105,7 +61,7 @@
       "class_type": "KSampler",
       "inputs": {
         "model": [
-          "4",
+          "1",
           0
         ],
         "positive": [
@@ -154,7 +110,7 @@
           "10",
           0
         ],
-        "filename_prefix": "FisherPose"
+        "filename_prefix": "Qwen_Image_2.1_Base_25_Step"
       },
       "_meta": {
         "title": "SaveImage"

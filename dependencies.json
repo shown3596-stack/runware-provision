@@ -1252,12 +1252,18 @@
     "qwen-image-2-1-turbo-fp8.json": {
       "custom_nodes": [],
       "review": [],
-      "name": "Qwen Image 2.1 Turbo FP8 (abenzerps) 8 Step (2026-12-23)"
+      "name": "Qwen Image 2.1 Turbo FP8 (abenzerps) 8 Step (2026-12-23)",
+      "extra_models": [
+        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+      ]
     },
     "qwen-image-2-1-turbo.json": {
       "custom_nodes": [],
       "review": [],
-      "name": "Qwen Image 2.1 Turbo"
+      "name": "Qwen Image 2.1 Turbo",
+      "extra_models": [
+        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+      ]
     },
     "z-image-turbo.json": {
       "custom_nodes": [],
@@ -1474,16 +1480,28 @@
       "name": "Krea 2 Turbo OpenPose FP8 10 Step (2026-12-21)"
     },
     "qwen-image-2-1-fisher-pose-25-step.json": {
-      "name": "Qwen Image 2.1 Fisher Pose 25 Step",
+      "name": "Qwen Image 2.1 Base 25 Step (2026-12-23)",
       "custom_nodes": [],
-      "review": []
+      "review": [],
+      "extra_models": [
+        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+      ]
     },
     "qwen-image-2-1-fisher-pose-viggle-turbo-6-step.json": {
-      "name": "Qwen Image 2.1 Fisher Pose Viggle Turbo 6 Step",
+      "name": "Qwen Image 2.1 Viggle Turbo 6 Step (2026-12-23)",
       "custom_nodes": [
         "qwen21-viggle-sigmas"
       ],
-      "review": []
+      "review": [],
+      "extra_models": [
+        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+      ]
+    },
+    "qwen-image-2-1-uncensored-omni-turbo.json": {
+      "name": "Qwen Image 2.1 Uncensored Omni Turbo",
+      "extra_models": [
+        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+      ]
     }
   }
 }
