@@ -237,6 +237,16 @@
       "review": null,
       "verified_date": "2026-10-24"
     },
+    "models/diffusion_models/qwen-image-2.1-turbo-fp8.safetensors": {
+      "url": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized/resolve/4de83c75b119a35a7f09bd15f824cf4543de45f3/qwen-image-2.1-turbo-fp8.safetensors",
+      "source": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized/blob/4de83c75b119a35a7f09bd15f824cf4543de45f3/qwen-image-2.1-turbo-fp8.safetensors",
+      "revision": "4de83c75b119a35a7f09bd15f824cf4543de45f3",
+      "sha256": "91c94b061a3fdd6271d59b9062149d98a0664d9445735b32a57fe91d83f43a79",
+      "size_bytes": 7133546412,
+      "approx_gb": 7.13,
+      "review": null,
+      "verified_date": "2026-12-23"
+    },
     "models/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors": {
       "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/df94239739eef7205973a145ffa6f441f7b64e84/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors",
       "source": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/df94239739eef7205973a145ffa6f441f7b64e84/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors",
@@ -1238,6 +1248,11 @@
       "name": "Mage Flow Turbo",
       "custom_nodes": [],
       "review": []
+    },
+    "qwen-image-2-1-turbo-fp8.json": {
+      "custom_nodes": [],
+      "review": [],
+      "name": "Qwen Image 2.1 Turbo FP8 (abenzerps) 8 Step"
     },
     "qwen-image-2-1-turbo.json": {
       "custom_nodes": [],

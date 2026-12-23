@@ -1,3 +1,13 @@
+# Qwen Image 2.1 Turbo FP8 (abenzerps) — 23 December 2026
+
+The separate FP8 workflow uses the [abenzerps Turbo checkpoint](https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized/blob/4de83c75b119a35a7f09bd15f824cf4543de45f3/qwen-image-2.1-turbo-fp8.safetensors).
+The manifest pins its revision, 7,133,546,412-byte size and SHA-256.
+It retains the existing Qwen Turbo text encoder, VAE, prompt enhancer,
+cache, eight-step sigma schedule and CFG 1. The helper supports optional
+single-photo character conditioning using the same Qwen image encoder as
+the INT8 workflow. No additional custom node package is needed.
+Live inference and character fidelity comparison are pending.
+
 # MOSS Character reference v2 — experimental
 
 MOSS Image Base DMD 8 Step, Kromoss V3 BF16 46K and both Juggernaut MOSS
