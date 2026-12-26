@@ -973,15 +973,15 @@
       "review": null,
       "verified_date": "2026-12-22"
     },
-    "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors": {
-      "url": "https://huggingface.co/MIUProject/VNCCS_PoseStudio_QI2.1/resolve/7bec8407e327be44d0b5dd75adb43341fe6919a4/VNCCS_QI2_PoseStudioV1.1.safetensors",
-      "source": "https://huggingface.co/MIUProject/VNCCS_PoseStudio_QI2.1/blob/7bec8407e327be44d0b5dd75adb43341fe6919a4/VNCCS_QI2_PoseStudioV1.1.safetensors",
+    "models/loras/VNCCS_QI2_PoseStudioV3.safetensors": {
+      "url": "https://huggingface.co/MIUProject/VNCCS_PoseStudio_QI2.1/resolve/7bec8407e327be44d0b5dd75adb43341fe6919a4/VNCCS_QI2_PoseStudioV3.safetensors",
+      "source": "https://huggingface.co/MIUProject/VNCCS_PoseStudio_QI2.1/blob/7bec8407e327be44d0b5dd75adb43341fe6919a4/VNCCS_QI2_PoseStudioV3.safetensors",
       "revision": "7bec8407e327be44d0b5dd75adb43341fe6919a4",
-      "sha256": "d03c0ca3dd47c0de4c26c9c56562d12e7c968442c9decbb14d4b16bd5db3843d",
-      "size_bytes": 159436408,
+      "sha256": "52d63d76658f8098469e0346d287d88ad8e5ba6f76bb17ccfe57c7357bcbbdbb",
+      "size_bytes": 159436400,
       "approx_gb": 0.159,
       "review": null,
-      "verified_date": "2026-12-22"
+      "verified_date": "2026-12-26"
     },
     "models/loras/Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r128.safetensors": {
       "url": "https://huggingface.co/Viggle/Qwen-Image-2.1-viggle-turbo/resolve/009a44a895ef85f7e643c80fdca9543795248867/Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r128.safetensors",
@@ -1245,7 +1245,7 @@
       "review": [],
       "name": "Qwen Image 2.1 Turbo FP8 (abenzerps) 8 Step (2026-12-23)",
       "extra_models": [
-        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+        "models/loras/VNCCS_QI2_PoseStudioV3.safetensors"
       ]
     },
     "qwen-image-2-1-turbo.json": {
@@ -1253,7 +1253,7 @@
       "review": [],
       "name": "Qwen Image 2.1 Turbo",
       "extra_models": [
-        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+        "models/loras/VNCCS_QI2_PoseStudioV3.safetensors"
       ]
     },
     "z-image-turbo.json": {
@@ -1465,7 +1465,7 @@
       "custom_nodes": [],
       "review": [],
       "extra_models": [
-        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+        "models/loras/VNCCS_QI2_PoseStudioV3.safetensors"
       ]
     },
     "qwen-image-2-1-fisher-pose-viggle-turbo-6-step.json": {
@@ -1475,13 +1475,13 @@
       ],
       "review": [],
       "extra_models": [
-        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+        "models/loras/VNCCS_QI2_PoseStudioV3.safetensors"
       ]
     },
     "qwen-image-2-1-uncensored-omni-turbo.json": {
       "name": "Qwen Image 2.1 Uncensored Omni Turbo",
       "extra_models": [
-        "models/loras/VNCCS_QI2_PoseStudioV1.1.safetensors"
+        "models/loras/VNCCS_QI2_PoseStudioV3.safetensors"
       ]
     }
   }

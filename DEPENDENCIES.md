@@ -1093,7 +1093,7 @@ are retained. The saved workflow and fresh-Pod provisioning have not been GPU te
 Five Qwen 2.1 workflows support text-to-image, character reference, mannequin
 and pose photo in Artflow. The former Fisher entries retain their IDs and
 samplers as Qwen Image 2.1 Base 25 Step and Viggle Turbo 6 Step. Each workflow
-includes [VNCCS PoseStudio V1.1](https://huggingface.co/MIUProject/VNCCS_PoseStudio_QI2.1)
+includes [VNCCS PoseStudio V3](https://huggingface.co/MIUProject/VNCCS_PoseStudio_QI2.1)
 as an optional model dependency. Mannequin mode inserts it at strength 1 before
 the existing model acceleration/cache chain and uses the
 [Fisher Free Pose](https://github.com/Nuos/wf-ComfyUI-Fisher-Pose/tree/ab9d3b2c7ba2aac311a12a45dd73e246ac4d3711)
